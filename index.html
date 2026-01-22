@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlavourBite Restaurant</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-warning" href="#">FlavourBite</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#booking">Book Table</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero text-center d-flex align-items-center">
+  <div class="container">
+    <h1>Welcome to <span class="text-warning">FlavourBite</span></h1>
+    <p class="lead">Delicious food & unforgettable experience</p>
+    <a href="#booking" class="btn btn-warning btn-lg shadow">Book a Table</a>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features py-5 bg-light">
+  <div class="container">
+    <div class="row text-center">
+      <div class="col-md-4">
+        <div class="p-4 shadow rounded bg-white">
+          <h3>🥗 Fresh Ingredients</h3>
+          <p>We use locally sourced, fresh ingredients to serve healthy and tasty meals.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 shadow rounded bg-white">
+          <h3>🍷 Cozy Ambience</h3>
+          <p>A warm, family-friendly environment designed for your comfort.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 shadow rounded bg-white">
+          <h3>⚡ Fast Service</h3>
+          <p>Quick, efficient service to make your dining experience delightful.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Specials of the Day -->
+<section class="specials py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Today’s Specials</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="panner.jpg" class="card-img-top" alt="Special Dish 1">
+          <div class="card-body text-center">
+            <h5 class="card-title">Paneer Tikka</h5>
+            <p class="card-text">Smoky grilled paneer with spices.</p>
+            <p class="price">₹320</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="butterchicken.jpg" class="card-img-top" alt="Special Dish 2">
+          <div class="card-body text-center">
+            <h5 class="card-title">Butter Chicken</h5>
+            <p class="card-text">Classic creamy Indian curry.</p>
+            <p class="price">₹480</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="cheesecake.jpg" class="card-img-top" alt="Special Dish 3">
+          <div class="card-body text-center">
+            <h5 class="card-title">Cheesecake</h5>
+            <p class="card-text">Rich and creamy dessert with berry topping.</p>
+            <p class="price">₹270</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials py-5 bg-dark text-white">
+  <div class="container">
+    <h2 class="text-center mb-4">What Our Customers Say</h2>
+    <div id="carouselTestimonials" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner text-center">
+        <div class="carousel-item active">
+          <blockquote>"Best dining experience I’ve ever had. The food was amazing!"</blockquote>
+          <p>- Rahul Mehta</p>
+        </div>
+        <div class="carousel-item">
+          <blockquote>"The ambience is perfect for family dinners. Highly recommend!"</blockquote>
+          <p>- Priya Sharma</p>
+        </div>
+        <div class="carousel-item">
+          <blockquote>"Delicious food and quick service. Will visit again."</blockquote>
+          <p>- Arjun Patel</p>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselTestimonials" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselTestimonials" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Banner -->
+<section class="cta-banner py-5 text-center text-white">
+  <div class="container">
+    <h2>Ready for an Unforgettable Meal?</h2>
+    <a href="#booking" class="btn btn-light btn-lg mt-3">Reserve Your Table Now</a>
+  </div>
+</section>
+
+<!-- Menu Section -->
+<section id="menu" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Our Menu</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card menu-card shadow">
+          <img src="pasta.jpg" class="card-img-top" alt="Starter">
+          <div class="card-body text-center">
+            <h5 class="card-title">Pasta Primavera</h5>
+            <p class="card-text">Fresh vegetables in creamy sauce</p>
+            <p class="price">₹350</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card menu-card shadow">
+          <img src="grill.jpg" class="card-img-top" alt="Main Course">
+          <div class="card-body text-center">
+            <h5 class="card-title">Grilled Chicken</h5>
+            <p class="card-text">Served with roasted veggies</p>
+            <p class="price">₹450</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card menu-card shadow">
+          <img src="chaco.jpg" class="card-img-top" alt="Dessert">
+          <div class="card-body text-center">
+            <h5 class="card-title">Chocolate Lava Cake</h5>
+            <p class="card-text">Rich chocolate with molten center</p>
+            <p class="price">₹250</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About Section (Improved) -->
+<section id="about" class="about-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Text Content -->
+      <div class="col-md-6">
+        <h2 class="mb-4 text-warning">About Us</h2>
+        <p class="lead">
+          At <strong>FlavourBite</strong>, we believe dining is not just about food but about creating memories. 
+          Since our founding, we have been serving authentic recipes crafted with love and fresh ingredients.
+        </p>
+        <ul class="list-unstyled mt-3">
+          <li>✔️ Authentic recipes made fresh every day</li>
+          <li>✔️ Friendly staff and warm hospitality</li>
+          <li>✔️ Cozy ambience perfect for families & friends</li>
+          <li>✔️ Passion for food, tradition, and quality</li>
+        </ul>
+        <p class="mt-3">
+          Whether it’s a casual lunch, family dinner, or special celebration, 
+          FlavourBite is the perfect place to enjoy great food and even greater company.
+        </p>
+      </div>
+      <!-- Image Content -->
+      <div class="col-md-6 text-center">
+        <img src="flavourbitelogo.png" class="img-fluid rounded shadow" alt="About FlavourBite">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Gallery</h2>
+    <div class="row g-3">
+      <div class="col-md-3"><img src="pizza.jpg" class="img-fluid rounded shadow" alt="Pizza"></div>
+      <div class="col-md-3"><img src="pasta.jpg" class="img-fluid rounded shadow" alt="Pasta"></div>
+      <div class="col-md-3"><img src="burger.jpg" class="img-fluid rounded shadow" alt="Burger"></div>
+      <div class="col-md-3"><img src="cake.jpg" class="img-fluid rounded shadow" alt="Cake"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Booking Section -->
+<section id="booking" class="booking-section py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Book a Table</h2>
+    <form class="row g-3 bg-white p-4 shadow rounded">
+      <div class="col-md-6">
+        <label class="form-label">Name</label>
+        <input type="text" class="form-control" required>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" required>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Date</label>
+        <input type="date" class="form-control" required>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Time</label>
+        <input type="time" class="form-control" required>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Number of Guests</label>
+        <input type="number" class="form-control" required>
+      </div>
+      <div class="col-12 text-center">
+        <button type="submit" class="btn btn-warning btn-lg mt-3">Reserve Now</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-5 bg-dark text-white text-center">
+  <div class="container">
+    <h2 class="mb-4">Contact Us</h2>
+    <p>📍 123 Main Street, City, India</p>
+    <p>📞 +91 9876543210</p>
+    <p>✉️ contact@flavourbite.com</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+  <div class="container">
+    <p>&copy; 2025 FlavourBite Restaurant | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
